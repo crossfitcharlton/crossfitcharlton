@@ -1,5 +1,5 @@
 ---
 layout: home
-title: "CrossFit Charlton"
-date: 2023-05-14
+title: "CrossFit Charlton | CrossFit gym in Charlton, MA"
+date: 2026-12-07
 ---
