@@ -18,23 +18,22 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Crossfit Charlton
-email: jeff@paladinwebgroup.com
+title: CrossFit Charlton
+email: breen@crossfitcharlton.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Charlton's newest premier fitness facility
-  Featuring CrossFit's own Affiliating Program in a new state of the art facility.
-  Start Today with a Free 1-on-1 Intro
-
+  CrossFit classes, expert coaching, and a supportive community in Charlton, MA.
+  Start today with a free 1-on-1 intro.
+  
 # Staging only
 # baseurl: "crossfitcharlton" # the subpath of your site, e.g. /blog
 
 # Local and Production 
 baseurl: "" # the subpath of your site, e.g. /blog
 
-url: "https://www.crossfitcharlton.com/" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://www.crossfitcharlton.com" # the base hostname & protocol for your site, e.g. http://example.com
 facebook_username: CrossFitCharlton
-instagram_username:  crossfitcharlton
-github_username:  jeffhow
+instagram_username:  crossfit_charlton
+github_username:  crossfitcharlton
 
 # Build settings
 # theme: custom
