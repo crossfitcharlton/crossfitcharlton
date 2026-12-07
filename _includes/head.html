@@ -9,51 +9,35 @@
       gtag('config', 'G-PRCYFMGH08');
     </script>
     <!-- /Google Analytics -->
-      <meta charset="UTF-8">
-      <meta http-equiv="X-UA-Compatible" content="IE=edge">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
-  
-      <title>{{ page.title }}</title>
-      <meta name="description" content="Charlton's newest premier fitness facility featuring CrossFit's own Affiliating Program in a new state of the art facility.">
-  
-      <!-- Google Fonts -->
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Miriam+Libre:wght@400;700&family=Teko:wght@400;600&display=swap" rel="stylesheet">
-      <!-- /Google Fonts -->
-  
-      <link rel="icon" href="icon.svg" sizes="48x48">
-  
-      <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
-  
-      <!-- Social Media Meta Tags -->
-        <!--  Essential META Tags -->
-        <meta property="og:title" content="CrossFit Charlton">
-        <meta property="og:type" content="article" />
-        <meta property="og:image" content="{{ '/thumbnail.jpg' | relative_url }}">
-        {% if page.url %}
-          <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-        {% else %}
-          <meta property="og:url" content="{{ site.url }}">
-        {% endif %}
-  
-        <meta name="twitter:card" content="summary_large_image">
-        
-        <!--  Non-Essential, But Recommended -->
-        {% if page.description %}
-          <meta property="og:description" content="{{ page.description }}">
-        {% else %}
-          <meta property="og:description" content="{{ site.description }}">
-        {% endif %}
+    
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
 
-        <meta property="og:site_name" content="CrossFit Charlton">
-        <meta name="twitter:image:alt" content="CrossFit Charlton Logo and wordmark">
-        
-        <!--  Non-Essential, But Required for Analytics -->
-          <!-- Will setup once accounts are made -->
-          <!-- <meta property="fb:app_id" content="your_app_id" /> -->
-          <!-- <meta name="twitter:site" content="@website-username"> -->
-      <!-- /Social Media Meta Tags -->
-      
-    </head>
+    {% assign seo_description = page.description | default: site.description %}
+    <title>{{ page.title }}</title>
+    <meta name="description" content="{{ seo_description | escape }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Miriam+Libre:wght@400;700&family=Teko:wght@400;600&display=swap" rel="stylesheet">
+    <!-- /Google Fonts -->
+
+    <link rel="icon" href="{{ '/icon.svg' | relative_url }}" sizes="48x48">
+    <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+
+    <!-- Social Media Meta Tags -->
+    <meta property="og:title" content="{{ page.title | escape }}">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="{{ seo_description | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="{{ '/thumbnail.jpg' | absolute_url }}">
+    <meta property="og:site_name" content="CrossFit Charlton">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image:alt" content="CrossFit Charlton Logo and wordmark">
+    <!-- /Social Media Meta Tags -->
+
+</head>
